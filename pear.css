@@ -1,10 +1,10 @@
 
 html {
   background-color: goldenrod;
-  background-image: url(img/stone.png);
+  background-image: url(stone.png);
   background-repeat: no-repeat;
   background-size: cover;
-    cursor: url(../img/hoop32.png), auto;
+    cursor: url(hoop32.png), auto;
 }
 
 a {
@@ -113,11 +113,11 @@ button::after {
 }
 
 button:hover {
-  cursor: url(../img/hand32.png), auto;
+  cursor: url(hand32.png), auto;
 }
 
 a:hover {
-  cursor: url(../img/hand32.png), auto;
+  cursor: url(hand32.png), auto;
 }
 
 #donation {
